@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "3ilG31vkJcU=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\spgsc\\OneDrive\\Documents\\squash_the_creeps\\squash_the_creeps\\Squash the Creeps (3D).csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\spgsc\\.nuget\\packages\\godot.sourcegenerators\\4.6.1\\godot.sourcegenerators.4.6.1.nupkg.sha512",
+    "C:\\Users\\spgsc\\.nuget\\packages\\godotsharp\\4.6.1\\godotsharp.4.6.1.nupkg.sha512",
+    "C:\\Users\\spgsc\\.nuget\\packages\\godotsharpeditor\\4.6.1\\godotsharpeditor.4.6.1.nupkg.sha512"
+  ],
+  "logs": []
+}
